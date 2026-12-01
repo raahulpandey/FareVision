@@ -1,40 +1,273 @@
-Bus Operator,Ticket Price
-,777
-,1899
-6876ae8c1fe58c037e369435,935
-NXS-645-14138-1006181-1005922-20261114,959
-NXS-1292-35476-1006181-1005922-20261114,1199
-NXS-2117-63554-1006181-1005922-20261114,1169
- JD-388D,1129
-693ca914aaac2e421e5fa1ba,2416
-1935_344_1350_285_SEATCUMSLEEPER,1151
-1935_344_1385_340_SLEEPER,1084
-,1375
-,1331
-,1099
-,675
-1935_344_1420_365_SEATCUMSLEEPER,932
- JD-488D,1209
- JD-588D,1239
-,999
-,749
-Amritsar-Agra,899
-BSS Cool Cool (Attached Washroom),899
-Travel Point,1099
-,649
-,714
-,600
-,1800
-,1200
-,1800
-,2803
-,1800
-693ca914aaac2e421e5fa1ba,5051
-,5000
-69c07d462229992d43dc6a59,1331
-,899
-NXS-899-22857-1006181-1005922-20261114,979
-NXS-1406-38130-1006181-1005922-20261114,1199
-,800
-,999
-Amritsar-Delhi 04,799
+Scraped Date,Journey Date,Departure Time,Bus Operator,Bus Type,Available Seats,Ticket Price
+2026-12-02,2026-12-03,11:40 PM,IntrCity SmartBus,VE AC Semi Sleeper/Sleeper (2 + 1),35,349
+2026-12-02,2026-12-03,10:30 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),34,349
+2026-12-02,2026-12-03,10:05 PM,IntrCity SmartBus,AC Seater/Sleeper (2 + 1),41,359
+2026-12-02,2026-12-03,11:05 PM,IntrCity SmartBus,AC Semi Sleeper/Sleeper (2 + 1),31,359
+2026-12-02,2026-12-03,10:40 PM,IntrCity SmartBus,VE AC Semi Sleeper/Sleeper (2 + 1),31,379
+2026-12-02,2026-12-03,09:50 PM,IntrCity SmartBus,VE AC Semi Sleeper/Sleeper (2 + 1),28,379
+2026-12-02,2026-12-03,10:55 PM,zingbus plus,AC Electric Seater/Sleeper (2 + 1),32,399
+2026-12-02,2026-12-03,09:30 PM,Laxmi Holidays Pvt Ltd.,Bharat Benz AC Seater/Sleeper (2 + 1),43,400
+2026-12-02,2026-12-03,12:10 AM,Laxmi Holidays Pvt Ltd.,Bharat Benz AC Seater/Sleeper (2 + 1),41,400
+2026-12-02,2026-12-03,01:00 AM,Golden Temple Travels,AC Seater/Sleeper,40,405
+2026-12-02,2026-12-03,01:00 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),39,411
+2026-12-02,2026-12-03,05:05 PM,Laxmi Holidays Pvt Ltd.,VE AC Seater/Sleeper (2 + 2),53,432
+2026-12-02,2026-12-03,12:10 AM,SR Travels,AC Seater/Sleeper (2 + 2),39,450
+2026-12-02,2026-12-03,12:30 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),39,469
+2026-12-02,2026-12-03,08:30 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),42,469
+2026-12-02,2026-12-03,10:00 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),41,469
+2026-12-02,2026-12-03,01:30 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),37,469
+2026-12-02,2026-12-03,11:00 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),39,469
+2026-12-02,2026-12-03,01:45 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),31,469
+2026-12-02,2026-12-03,12:00 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),45,483
+2026-12-02,2026-12-03,08:55 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),40,493
+2026-12-02,2026-12-03,12:15 AM,Shree Satguru Travels,AC Seater/Sleeper (2 + 2),40,499
+2026-12-02,2026-12-03,01:00 AM,New Gold Star Travels,AC Seater/Sleeper (2 + 2),16,499
+2026-12-02,2026-12-03,03:10 AM,IntrCity SmartBus,Bharat Benz AC Seater/Sleeper (2 + 1),25,499
+2026-12-02,2026-12-03,08:55 PM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),38,499
+2026-12-02,2026-12-03,02:45 AM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),23,499
+2026-12-02,2026-12-03,11:15 PM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),38,499
+2026-12-02,2026-12-03,01:50 AM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),17,499
+2026-12-02,2026-12-03,10:50 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),35,499
+2026-12-02,2026-12-03,03:10 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),34,499
+2026-12-02,2026-12-03,12:35 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),33,499
+2026-12-02,2026-12-03,03:30 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),36,505
+2026-12-02,2026-12-03,07:20 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),44,505
+2026-12-02,2026-12-03,07:20 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),42,516
+2026-12-02,2026-12-03,11:15 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),36,516
+2026-12-02,2026-12-03,12:10 AM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),20,529
+2026-12-02,2026-12-03,03:15 AM,zingbus plus,Bharat Benz AC Semi Sleeper/Sleeper,32,532
+2026-12-02,2026-12-03,02:40 AM,zingbus plus,Bharat Benz AC Semi Sleeper/Sleeper,31,532
+2026-12-02,2026-12-03,10:30 PM,G R TRAVELS,AC Seater/Sleeper (2 + 1),23,540
+2026-12-02,2026-12-03,11:40 PM,FlixBus,Bharat Benz AC Seater/Sleeper,43,541
+2026-12-02,2026-12-03,01:45 AM,FlixBus,Bharat Benz AC Seater/Sleeper,38,541
+2026-12-02,2026-12-03,10:30 PM,FlixBus,Bharat Benz AC Semi Sleeper/Sleeper (2 + 1),46,541
+2026-12-02,2026-12-03,12:00 AM,FlixBus,Bharat Benz AC Semi Sleeper/Sleeper (2 + 1),38,541
+2026-12-02,2026-12-03,02:00 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),45,543
+2026-12-02,2026-12-03,01:30 AM,Radhe Travels,AC Seater/Sleeper (2 + 1),32,548
+2026-12-02,2026-12-03,10:45 PM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),39,549
+2026-12-02,2026-12-03,11:55 PM,Prince Travels(prnv),Bharat Benz AC Seater/Sleeper,38,550
+2026-12-02,2026-12-03,07:55 PM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),30,550
+2026-12-02,2026-12-03,10:25 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),31,552
+2026-12-02,2026-12-03,10:25 PM,zingbus plus,Bharat Benz AC Seater/Sleeper,41,555
+2026-12-02,2026-12-03,03:25 AM,FlixBus,Bharat Benz AC Seater/Sleeper,34,560
+2026-12-02,2026-12-03,03:40 AM,FlixBus,Bharat Benz AC Seater/Sleeper,40,570
+2026-12-02,2026-12-03,02:15 AM,FlixBus,Bharat Benz AC Seater/Sleeper,39,570
+2026-12-02,2026-12-03,10:30 PM,IntrCity SmartBus,AC Seater/Sleeper (2 + 2),28,579
+2026-12-02,2026-12-03,11:40 PM,Bhawani Travels,Bharat Benz AC Seater/Sleeper,50,585
+2026-12-02,2026-12-03,12:15 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),35,587
+2026-12-02,2026-12-03,12:50 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),30,587
+2026-12-02,2026-12-03,06:30 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),28,587
+2026-12-02,2026-12-03,04:15 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),40,587
+2026-12-02,2026-12-03,03:55 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),29,587
+2026-12-02,2026-12-03,11:55 PM,Golden Temple Express Volvo®,AC Seater/Sleeper (2 + 2),39,599
+2026-12-02,2026-12-03,11:35 PM,RS Yadav Smart Bus,VE AC Seater/Sleeper (2 + 1),39,599
+2026-12-02,2026-12-03,11:41 PM,Golden Temple Express Volvo®,VE AC Seater/Sleeper (2 + 1),28,599
+2026-12-02,2026-12-03,12:40 AM,Golden Temple Express Volvo®,AC Seater/Sleeper (2 + 2),22,599
+2026-12-02,2026-12-03,10:35 PM,Golden Temple Express Volvo®,AC Seater/Sleeper (2 + 2),31,599
+2026-12-02,2026-12-03,06:45 PM,BSS Cool Cool Travels,Eicher AC Seater (2 + 2),44,599
+2026-12-02,2026-12-03,11:25 PM,Golden Temple Express Volvo®,VE AC Seater/Sleeper (2 + 1),22,599
+2026-12-02,2026-12-03,10:50 PM,Fateh Tour and Travels,AC Seater/Sleeper (2 + 2),38,600
+2026-12-02,2026-12-03,10:55 PM,ADTC Lemon Bus Service,VOLVO AC Multiaxle Semi Sleeper (2 + 2),33,600
+2026-12-02,2026-12-03,08:30 PM,KISSAN TRAVELS,Bharat Benz AC Seater/Sleeper,29,649
+2026-12-02,2026-12-03,10:40 PM,Golden Temple Express Volvo®,AC Seater/Sleeper (2 + 2),25,649
+2026-12-02,2026-12-03,08:40 PM,Armaan Tour & Travels,AC Seater/Sleeper (2 + 1),47,649
+2026-12-02,2026-12-03,10:40 PM,Banjara Travels,Ashok Leyland AC Seater/Sleeper,33,651
+2026-12-02,2026-12-03,10:40 PM,Banjara Travels,Ashok Leyland AC Seater/Sleeper,33,651
+2026-12-02,2026-12-03,09:35 PM,IntrCity SmartBus,VE AC Semi Sleeper/Sleeper (2 + 1),27,659
+2026-12-02,2026-12-03,03:35 AM,zingbus plus,Bharat Benz AC Seater/Sleeper,27,663
+2026-12-02,2026-12-03,10:00 PM,New Navyug Travels,AC Sleeper (2 + 1),35,675
+2026-12-02,2026-12-03,11:50 PM,New Pal Tour and Travels,AC Sleeper,40,680
+2026-12-02,2026-12-03,01:45 AM,Shri Ram Transport Company,Bharat Benz AC Sleeper (2 + 1),28,687
+2026-12-02,2026-12-03,02:25 AM,Shri Ram Transport Company,Bharat Benz AC Sleeper (2 + 1),30,687
+2026-12-02,2026-12-03,02:00 AM,zingbus plus,Bharat Benz AC Semi Sleeper/Sleeper,30,690
+2026-12-02,2026-12-03,02:30 AM,Ashok Bus Service(Delhi),VE AC Seater/Sleeper (2 + 2),37,699
+2026-12-02,2026-12-03,11:40 PM,Travel Point,AC Seater/Sleeper,50,699
+2026-12-02,2026-12-03,12:20 AM,Fateh Tour and Travels,AC Seater/Sleeper (2 + 2),39,699
+2026-12-02,2026-12-03,11:05 PM,FlixBus,NON-AC Sleeper (2 + 1),32,713
+2026-12-02,2026-12-03,12:25 AM,FlixBus,NON-AC Sleeper (2 + 1),33,713
+2026-12-02,2026-12-03,08:15 PM,Shri Krishna Travels ( jai shri ganesh yatra com.),Bharat Benz AC Seater/Sleeper (2 + 1),23,749
+2026-12-02,2026-12-03,04:50 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),37,763
+2026-12-02,2026-12-03,11:20 PM,G R TRAVELS,AC Seater/Sleeper (2 + 1),23,799
+2026-12-02,2026-12-03,12:40 AM,IntrCity SmartBus,AC Sleeper (2 + 1),13,829
+2026-12-02,2026-12-03,09:20 PM,INDO CANADIAN TRANSPORT CO PVT LTD,Bharat Benz AC Seater/Sleeper (2 + 1),39,834
+2026-12-02,2026-12-03,11:55 PM,SR Travels,AC Sleeper,39,850
+2026-12-02,2026-12-03,11:55 PM,Globehopper Mobility,VOLVO 9600 AC Multiaxle Sleeper (2 + 1),29,859
+2026-12-02,2026-12-03,09:10 PM,Devraj Travels,Bharat Benz AC Seater/Sleeper,37,899
+2026-12-02,2026-12-03,08:00 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),47,905
+2026-12-02,2026-12-03,08:50 AM,PEPSU,VOLVO AC Pushback Seater (2 + 2),33,983
+2026-12-02,2026-12-03,05:20 AM,PEPSU,VOLVO AC Pushback Seater (2 + 2),37,983
+2026-12-02,2026-12-03,07:10 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),37,983
+2026-12-02,2026-12-03,03:45 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),31,983
+2026-12-02,2026-12-03,06:45 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),35,983
+2026-12-02,2026-12-03,08:00 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),37,983
+2026-12-02,2026-12-03,07:00 AM,PEPSU,VOLVO AC Pushback Seater (2 + 2),38,983
+2026-12-02,2026-12-03,11:55 PM,BSS Cool Cool Travels,TATA AC Seater/Sleeper,50,999
+2026-12-02,2026-12-03,11:55 PM,SR Travels,AC Sleeper,38,999
+2026-12-02,2026-12-03,08:40 PM,Vijay Tour And Travels,Ashok Leyland AC Seater/Sleeper,34,1000
+2026-12-02,2026-12-03,01:05 AM,IntrCity SmartBus,Bharat Benz AC Sleeper (2 + 1),18,1029
+2026-12-02,2026-12-03,12:40 AM,IntrCity SmartBus,AC Sleeper (2 + 1),13,1038
+2026-12-02,2026-12-03,04:40 AM,Radhe Travels,Bharat Benz AC Seater (2 + 1),29,1088
+2026-12-02,2026-12-03,10:50 PM,Lavish Travels,AC Seater/Sleeper (2 + 2),48,1099
+2026-12-02,2026-12-03,10:50 PM,Katra-Delhi,Bharat Benz AC Semi Sleeper/Sleeper (2 + 1),31,1100
+2026-12-02,2026-12-03,08:00 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),37,1107
+2026-12-02,2026-12-03,07:10 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),37,1107
+2026-12-02,2026-12-03,05:20 AM,PEPSU,VOLVO AC Pushback Seater (2 + 2),37,1107
+2026-12-02,2026-12-03,07:00 AM,PEPSU,VOLVO AC Pushback Seater (2 + 2),38,1107
+2026-12-02,2026-12-03,06:45 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),35,1107
+2026-12-02,2026-12-03,03:45 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),31,1107
+2026-12-02,2026-12-03,08:50 AM,PEPSU,VOLVO AC Pushback Seater (2 + 2),33,1107
+2026-12-02,2026-12-03,02:15 AM,BSS Cool Cool Travels,AC Seater/Sleeper,34,1199
+2026-12-02,2026-12-03,01:05 AM,IntrCity SmartBus,Bharat Benz AC Sleeper (2 + 1),18,1238
+2026-12-02,2026-12-03,01:55 AM,IntrCity SmartBus,VOLVO 9600 AC Multiaxle Sleeper (2 + 1),19,1279
+2026-12-02,2026-12-03,08:45 AM,INDO CANADIAN TRANSPORT CO PVT LTD,Bharat Benz AC Seater/Sleeper (2 + 1),30,1293
+2026-12-02,2026-12-03,05:00 PM,Vijay Tour And Travels,Bharat Benz AC Seater/Sleeper,34,1399
+2026-12-02,2026-12-03,05:50 AM,Katra-Delhi,Bharat Benz AC Semi Sleeper/Sleeper (2 + 1),36,1399
+2026-12-02,2026-12-03,04:55 AM,Perfect Holiday,VE AC Sleeper (2 + 2),44,1400
+2026-12-02,2026-12-03,02:50 AM,Katra-Delhi,Bharat Benz AC Semi Sleeper/Sleeper (2 + 1),29,1499
+2026-12-02,2026-12-03,03:30 AM,RK Holiday,Ashok Leyland AC Seater/Sleeper,37,1499
+2026-12-02,2026-12-03,01:50 AM,Sai Golden Bus,AC Sleeper,12,1500
+2026-12-02,2026-12-03,05:00 PM,Vijay Tour And Travels,Bharat Benz AC Seater/Sleeper,34,1599
+2026-12-02,2026-12-03,05:20 AM,Laxmi Holidays Pvt Ltd.,Bharat Benz AC Sleeper (2 + 1),18,1838
+2026-12-02,2026-12-03,11:15 PM,zingbus plus,VOLVO 9600 SLX AC Multiaxle Sleeper (2 + 1),29,2469
+2026-12-02,2026-12-03,02:40 AM,Laxmi Holidays Pvt Ltd.,Bharat Benz AC Sleeper (2 + 1),6,2633
+2026-12-02,2026-12-03,02:05 AM,Rabab Safar,VOLVO 9600 AC Multiaxle Sleeper (2 + 1),1,2875
+2026-12-02,2026-12-03,11:15 PM,zingbus plus,VOLVO 9600 SLX AC Multiaxle Sleeper (2 + 1),29,3897
+2026-12-02,2026-12-03,03:15 AM,Travel Point,AC Seater/Sleeper,50,4499
+2026-12-02,2026-12-03,10:40 PM,Banjara Satguru Travels,Ashok Leyland AC Seater (2 + 2),48,5000
+2026-12-02,2026-12-03,11:40 PM,INDO CANADIAN TRANSPORT CO PVT LTD,Bharat Benz AC Seater/Sleeper (2 + 1),1,14999
+2026-12-02,2026-12-03,11:40 PM,IntrCity SmartBus,VE AC Semi Sleeper/Sleeper (2 + 1),35,349
+2026-12-02,2026-12-03,10:30 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),34,349
+2026-12-02,2026-12-03,10:05 PM,IntrCity SmartBus,AC Seater/Sleeper (2 + 1),41,359
+2026-12-02,2026-12-03,11:05 PM,IntrCity SmartBus,AC Semi Sleeper/Sleeper (2 + 1),31,359
+2026-12-02,2026-12-03,10:40 PM,IntrCity SmartBus,VE AC Semi Sleeper/Sleeper (2 + 1),31,379
+2026-12-02,2026-12-03,09:50 PM,IntrCity SmartBus,VE AC Semi Sleeper/Sleeper (2 + 1),28,379
+2026-12-02,2026-12-03,10:55 PM,zingbus plus,AC Electric Seater/Sleeper (2 + 1),32,399
+2026-12-02,2026-12-03,09:30 PM,Laxmi Holidays Pvt Ltd.,Bharat Benz AC Seater/Sleeper (2 + 1),43,400
+2026-12-02,2026-12-03,12:10 AM,Laxmi Holidays Pvt Ltd.,Bharat Benz AC Seater/Sleeper (2 + 1),41,400
+2026-12-02,2026-12-03,01:00 AM,Golden Temple Travels,AC Seater/Sleeper,40,405
+2026-12-02,2026-12-03,01:00 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),39,411
+2026-12-02,2026-12-03,05:05 PM,Laxmi Holidays Pvt Ltd.,VE AC Seater/Sleeper (2 + 2),53,432
+2026-12-02,2026-12-03,12:10 AM,SR Travels,AC Seater/Sleeper (2 + 2),39,450
+2026-12-02,2026-12-03,12:30 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),39,469
+2026-12-02,2026-12-03,08:30 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),42,469
+2026-12-02,2026-12-03,10:00 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),41,469
+2026-12-02,2026-12-03,01:30 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),37,469
+2026-12-02,2026-12-03,11:00 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),39,469
+2026-12-02,2026-12-03,01:45 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),31,469
+2026-12-02,2026-12-03,12:00 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),45,483
+2026-12-02,2026-12-03,08:55 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),40,493
+2026-12-02,2026-12-03,12:15 AM,Shree Satguru Travels,AC Seater/Sleeper (2 + 2),40,499
+2026-12-02,2026-12-03,01:00 AM,New Gold Star Travels,AC Seater/Sleeper (2 + 2),16,499
+2026-12-02,2026-12-03,03:10 AM,IntrCity SmartBus,Bharat Benz AC Seater/Sleeper (2 + 1),25,499
+2026-12-02,2026-12-03,08:55 PM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),38,499
+2026-12-02,2026-12-03,02:45 AM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),23,499
+2026-12-02,2026-12-03,11:15 PM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),38,499
+2026-12-02,2026-12-03,01:50 AM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),17,499
+2026-12-02,2026-12-03,10:50 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),35,499
+2026-12-02,2026-12-03,03:10 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),34,499
+2026-12-02,2026-12-03,12:35 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),33,499
+2026-12-02,2026-12-03,03:30 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),36,505
+2026-12-02,2026-12-03,07:20 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),44,505
+2026-12-02,2026-12-03,07:20 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),42,516
+2026-12-02,2026-12-03,11:15 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),36,516
+2026-12-02,2026-12-03,12:10 AM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),20,529
+2026-12-02,2026-12-03,03:15 AM,zingbus plus,Bharat Benz AC Semi Sleeper/Sleeper,32,532
+2026-12-02,2026-12-03,02:40 AM,zingbus plus,Bharat Benz AC Semi Sleeper/Sleeper,31,532
+2026-12-02,2026-12-03,10:30 PM,G R TRAVELS,AC Seater/Sleeper (2 + 1),23,540
+2026-12-02,2026-12-03,11:40 PM,FlixBus,Bharat Benz AC Seater/Sleeper,43,541
+2026-12-02,2026-12-03,01:45 AM,FlixBus,Bharat Benz AC Seater/Sleeper,38,541
+2026-12-02,2026-12-03,10:30 PM,FlixBus,Bharat Benz AC Semi Sleeper/Sleeper (2 + 1),46,541
+2026-12-02,2026-12-03,12:00 AM,FlixBus,Bharat Benz AC Semi Sleeper/Sleeper (2 + 1),38,541
+2026-12-02,2026-12-03,02:00 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),45,543
+2026-12-02,2026-12-03,01:30 AM,Radhe Travels,AC Seater/Sleeper (2 + 1),32,548
+2026-12-02,2026-12-03,10:45 PM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),39,549
+2026-12-02,2026-12-03,11:55 PM,Prince Travels(prnv),Bharat Benz AC Seater/Sleeper,38,550
+2026-12-02,2026-12-03,07:55 PM,Ram Dalal Holidays,Bharat Benz AC Sleeper (2 + 1),30,550
+2026-12-02,2026-12-03,10:25 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),31,552
+2026-12-02,2026-12-03,10:25 PM,zingbus plus,Bharat Benz AC Seater/Sleeper,41,555
+2026-12-02,2026-12-03,03:25 AM,FlixBus,Bharat Benz AC Seater/Sleeper,34,560
+2026-12-02,2026-12-03,03:40 AM,FlixBus,Bharat Benz AC Seater/Sleeper,40,570
+2026-12-02,2026-12-03,02:15 AM,FlixBus,Bharat Benz AC Seater/Sleeper,39,570
+2026-12-02,2026-12-03,10:30 PM,IntrCity SmartBus,AC Seater/Sleeper (2 + 2),28,579
+2026-12-02,2026-12-03,11:40 PM,Bhawani Travels,Bharat Benz AC Seater/Sleeper,50,585
+2026-12-02,2026-12-03,12:15 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),35,587
+2026-12-02,2026-12-03,12:50 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),30,587
+2026-12-02,2026-12-03,06:30 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),28,587
+2026-12-02,2026-12-03,04:15 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),40,587
+2026-12-02,2026-12-03,03:55 AM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),29,587
+2026-12-02,2026-12-03,11:55 PM,Golden Temple Express Volvo®,AC Seater/Sleeper (2 + 2),39,599
+2026-12-02,2026-12-03,11:35 PM,RS Yadav Smart Bus,VE AC Seater/Sleeper (2 + 1),39,599
+2026-12-02,2026-12-03,11:41 PM,Golden Temple Express Volvo®,VE AC Seater/Sleeper (2 + 1),28,599
+2026-12-02,2026-12-03,12:40 AM,Golden Temple Express Volvo®,AC Seater/Sleeper (2 + 2),22,599
+2026-12-02,2026-12-03,10:35 PM,Golden Temple Express Volvo®,AC Seater/Sleeper (2 + 2),31,599
+2026-12-02,2026-12-03,06:45 PM,BSS Cool Cool Travels,Eicher AC Seater (2 + 2),44,599
+2026-12-02,2026-12-03,11:25 PM,Golden Temple Express Volvo®,VE AC Seater/Sleeper (2 + 1),22,599
+2026-12-02,2026-12-03,10:50 PM,Fateh Tour and Travels,AC Seater/Sleeper (2 + 2),38,600
+2026-12-02,2026-12-03,10:55 PM,ADTC Lemon Bus Service,VOLVO AC Multiaxle Semi Sleeper (2 + 2),33,600
+2026-12-02,2026-12-03,08:30 PM,KISSAN TRAVELS,Bharat Benz AC Seater/Sleeper,29,649
+2026-12-02,2026-12-03,10:40 PM,Golden Temple Express Volvo®,AC Seater/Sleeper (2 + 2),25,649
+2026-12-02,2026-12-03,08:40 PM,Armaan Tour & Travels,AC Seater/Sleeper (2 + 1),47,649
+2026-12-02,2026-12-03,10:40 PM,Banjara Travels,Ashok Leyland AC Seater/Sleeper,33,651
+2026-12-02,2026-12-03,10:40 PM,Banjara Travels,Ashok Leyland AC Seater/Sleeper,33,651
+2026-12-02,2026-12-03,09:35 PM,IntrCity SmartBus,VE AC Semi Sleeper/Sleeper (2 + 1),27,659
+2026-12-02,2026-12-03,03:35 AM,zingbus plus,Bharat Benz AC Seater/Sleeper,27,663
+2026-12-02,2026-12-03,10:00 PM,New Navyug Travels,AC Sleeper (2 + 1),35,675
+2026-12-02,2026-12-03,11:50 PM,New Pal Tour and Travels,AC Sleeper,40,680
+2026-12-02,2026-12-03,01:45 AM,Shri Ram Transport Company,Bharat Benz AC Sleeper (2 + 1),28,687
+2026-12-02,2026-12-03,02:25 AM,Shri Ram Transport Company,Bharat Benz AC Sleeper (2 + 1),30,687
+2026-12-02,2026-12-03,02:00 AM,zingbus plus,Bharat Benz AC Semi Sleeper/Sleeper,30,690
+2026-12-02,2026-12-03,02:30 AM,Ashok Bus Service(Delhi),VE AC Seater/Sleeper (2 + 2),37,699
+2026-12-02,2026-12-03,11:40 PM,Travel Point,AC Seater/Sleeper,50,699
+2026-12-02,2026-12-03,12:20 AM,Fateh Tour and Travels,AC Seater/Sleeper (2 + 2),39,699
+2026-12-02,2026-12-03,11:05 PM,FlixBus,NON-AC Sleeper (2 + 1),32,713
+2026-12-02,2026-12-03,12:25 AM,FlixBus,NON-AC Sleeper (2 + 1),33,713
+2026-12-02,2026-12-03,08:15 PM,Shri Krishna Travels ( jai shri ganesh yatra com.),Bharat Benz AC Seater/Sleeper (2 + 1),23,749
+2026-12-02,2026-12-03,04:50 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),37,763
+2026-12-02,2026-12-03,11:20 PM,G R TRAVELS,AC Seater/Sleeper (2 + 1),23,799
+2026-12-02,2026-12-03,12:40 AM,IntrCity SmartBus,AC Sleeper (2 + 1),13,829
+2026-12-02,2026-12-03,09:20 PM,INDO CANADIAN TRANSPORT CO PVT LTD,Bharat Benz AC Seater/Sleeper (2 + 1),39,834
+2026-12-02,2026-12-03,11:55 PM,SR Travels,AC Sleeper,39,850
+2026-12-02,2026-12-03,11:55 PM,Globehopper Mobility,VOLVO 9600 AC Multiaxle Sleeper (2 + 1),29,859
+2026-12-02,2026-12-03,09:10 PM,Devraj Travels,Bharat Benz AC Seater/Sleeper,37,899
+2026-12-02,2026-12-03,08:00 PM,INDO CANADIAN EXPRESS PRIVATE LIMITED,Bharat Benz AC Seater/Sleeper (2 + 1),47,905
+2026-12-02,2026-12-03,08:50 AM,PEPSU,VOLVO AC Pushback Seater (2 + 2),33,983
+2026-12-02,2026-12-03,05:20 AM,PEPSU,VOLVO AC Pushback Seater (2 + 2),37,983
+2026-12-02,2026-12-03,07:10 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),37,983
+2026-12-02,2026-12-03,03:45 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),31,983
+2026-12-02,2026-12-03,06:45 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),35,983
+2026-12-02,2026-12-03,08:00 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),37,983
+2026-12-02,2026-12-03,07:00 AM,PEPSU,VOLVO AC Pushback Seater (2 + 2),38,983
+2026-12-02,2026-12-03,11:55 PM,BSS Cool Cool Travels,TATA AC Seater/Sleeper,50,999
+2026-12-02,2026-12-03,11:55 PM,SR Travels,AC Sleeper,38,999
+2026-12-02,2026-12-03,08:40 PM,Vijay Tour And Travels,Ashok Leyland AC Seater/Sleeper,34,1000
+2026-12-02,2026-12-03,01:05 AM,IntrCity SmartBus,Bharat Benz AC Sleeper (2 + 1),18,1029
+2026-12-02,2026-12-03,12:40 AM,IntrCity SmartBus,AC Sleeper (2 + 1),13,1038
+2026-12-02,2026-12-03,04:40 AM,Radhe Travels,Bharat Benz AC Seater (2 + 1),29,1088
+2026-12-02,2026-12-03,10:50 PM,Lavish Travels,AC Seater/Sleeper (2 + 2),48,1099
+2026-12-02,2026-12-03,10:50 PM,Katra-Delhi,Bharat Benz AC Semi Sleeper/Sleeper (2 + 1),31,1100
+2026-12-02,2026-12-03,08:00 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),37,1107
+2026-12-02,2026-12-03,07:10 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),37,1107
+2026-12-02,2026-12-03,05:20 AM,PEPSU,VOLVO AC Pushback Seater (2 + 2),37,1107
+2026-12-02,2026-12-03,07:00 AM,PEPSU,VOLVO AC Pushback Seater (2 + 2),38,1107
+2026-12-02,2026-12-03,06:45 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),35,1107
+2026-12-02,2026-12-03,03:45 PM,PEPSU,VOLVO AC Pushback Seater (2 + 2),31,1107
+2026-12-02,2026-12-03,08:50 AM,PEPSU,VOLVO AC Pushback Seater (2 + 2),33,1107
+2026-12-02,2026-12-03,02:15 AM,BSS Cool Cool Travels,AC Seater/Sleeper,34,1199
+2026-12-02,2026-12-03,01:05 AM,IntrCity SmartBus,Bharat Benz AC Sleeper (2 + 1),18,1238
+2026-12-02,2026-12-03,01:55 AM,IntrCity SmartBus,VOLVO 9600 AC Multiaxle Sleeper (2 + 1),19,1279
+2026-12-02,2026-12-03,08:45 AM,INDO CANADIAN TRANSPORT CO PVT LTD,Bharat Benz AC Seater/Sleeper (2 + 1),30,1293
+2026-12-02,2026-12-03,05:00 PM,Vijay Tour And Travels,Bharat Benz AC Seater/Sleeper,34,1399
+2026-12-02,2026-12-03,05:50 AM,Katra-Delhi,Bharat Benz AC Semi Sleeper/Sleeper (2 + 1),36,1399
+2026-12-02,2026-12-03,04:55 AM,Perfect Holiday,VE AC Sleeper (2 + 2),44,1400
+2026-12-02,2026-12-03,02:50 AM,Katra-Delhi,Bharat Benz AC Semi Sleeper/Sleeper (2 + 1),29,1499
+2026-12-02,2026-12-03,03:30 AM,RK Holiday,Ashok Leyland AC Seater/Sleeper,37,1499
+2026-12-02,2026-12-03,01:50 AM,Sai Golden Bus,AC Sleeper,12,1500
+2026-12-02,2026-12-03,05:00 PM,Vijay Tour And Travels,Bharat Benz AC Seater/Sleeper,34,1599
+2026-12-02,2026-12-03,05:20 AM,Laxmi Holidays Pvt Ltd.,Bharat Benz AC Sleeper (2 + 1),18,1838
+2026-12-02,2026-12-03,11:15 PM,zingbus plus,VOLVO 9600 SLX AC Multiaxle Sleeper (2 + 1),29,2469
+2026-12-02,2026-12-03,02:40 AM,Laxmi Holidays Pvt Ltd.,Bharat Benz AC Sleeper (2 + 1),6,2633
+2026-12-02,2026-12-03,02:05 AM,Rabab Safar,VOLVO 9600 AC Multiaxle Sleeper (2 + 1),1,2875
+2026-12-02,2026-12-03,11:15 PM,zingbus plus,VOLVO 9600 SLX AC Multiaxle Sleeper (2 + 1),29,3897
+2026-12-02,2026-12-03,03:15 AM,Travel Point,AC Seater/Sleeper,50,4499
+2026-12-02,2026-12-03,10:40 PM,Banjara Satguru Travels,Ashok Leyland AC Seater (2 + 2),48,5000
+2026-12-02,2026-12-03,11:40 PM,INDO CANADIAN TRANSPORT CO PVT LTD,Bharat Benz AC Seater/Sleeper (2 + 1),1,14999
